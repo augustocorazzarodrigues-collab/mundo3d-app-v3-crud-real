@@ -1,0 +1,1 @@
+export default function PageHeader({title,description,eyebrow='Mundo 3D Gestão'}){return <div className="pageHeader"><div className="eyebrow">{eyebrow}</div><h2>{title}</h2><p>{description}</p></div>}

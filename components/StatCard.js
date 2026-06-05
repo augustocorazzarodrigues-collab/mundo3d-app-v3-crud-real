@@ -1,0 +1,1 @@
+export default function StatCard({title,value,variant='info',subtitle,icon='•'}){return <div className={`card ${variant}`}><div className="cardTop"><div><h3>{title}</h3><div className="value">{value}</div></div><div className="icon">{icon}</div></div>{subtitle?<div className="sub">{subtitle}</div>:null}</div>}
